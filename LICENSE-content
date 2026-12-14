@@ -1,0 +1,18 @@
+Content licence (texts and own images of this website)
+======================================================
+
+Copyright (C) 2023-2026 François de Kermenguy
+
+Verbatim copying and redistribution of this entire page are permitted
+provided this notice is preserved.
+
+This applies to each page of the website (the files in src/ and the pages
+generated from them in docs/), unless the page states otherwise. Any other
+use, including modified versions, translations or excerpts beyond normal
+quotation, requires the author's permission.
+
+Third-party material is not covered by this permission and belongs to its
+authors. This includes quotations from other authors and reproduced images.
+
+The source code of the site (build.sh and templates/) is licensed
+separately under the GNU General Public License v3 or later: see LICENSE.

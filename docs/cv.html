@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Let the browser use its own dark colours when the system is in dark mode. -->
+<meta name="color-scheme" content="light dark">
+<title>Curriculum Vitae - François de Kermenguy's Personal Site</title>
+<link rel="icon" href="Blason_famille_fr_de_Kermenguy.svg" type="image/svg+xml">
+<style>
+  /* Narrow centred column; everything else is the browser default. */
+  body { max-width: 45em; margin: 0 auto; padding: 0 1em; line-height: 1.5; }
+  img { max-width: 100%; height: auto; }
+  /* Space between long list items so each one reads as a separate entry. */
+  li + li { margin-top: .4em; }
+  /* CV drop-downs: the clickable title looks like a section heading. */
+  summary { font-size: 1.4em; font-weight: bold; cursor: pointer; margin: .6em 0; }
+  details[open] { margin-bottom: 1.5em; }
+  /* Indent the text under each CV heading, like the lists in other sections. */
+  details > p { margin-left: 2.5em; }
+  /* Education: degrees (h4) are indented under their institution (h3). */
+  details > h4 { margin-left: 1.25em; margin-bottom: .6em;
+                 display: list-item; list-style: disc inside; }
+  /* Small grey line under a heading: place and dates (CV pages). */
+  .meta { display: block; color: GrayText; margin-top: -.6em; }
+  /* Code: light box in both modes so the highlighting colours stay readable. */
+  pre { background: #f4f4f4; color: #000; padding: .5em; overflow-x: auto; }
+  @media (prefers-color-scheme: dark) {
+    a { color: #8cf; }
+    a:visited { color: #c9f; }
+  }
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="cv.html">CV</a>
+</nav>
+<hr>
+<main>
+<h1>Curriculum Vitae</h1>
+<!-- The sections below come from the files in src/cv/ (in the order of their
+     number: 1-experience.md, 2-education.md...). Each one becomes a drop-down.
+     To add a section, add a file like src/cv/8-name.md with a "title:" line. -->
+<details>
+<summary>
+Research and clinical experience
+</summary>
+<h3 id="radiation-oncology-medical-physics-resident">
+Radiation Oncology Medical Physics Resident
+</h3>
+<p>
+<span class="meta">Harvard Medical School, Mass General Brigham · Boston, MA · July 2026 – present</span>
+</p>
+<p>
+Three years program combining research and clinical training in therapeutic radiation medical physics.
+</p>
+<h3 id="research-fellow">
+Research Fellow
+</h3>
+<p>
+<span class="meta">Harvard Medical School, Dana-Farber Cancer Institute, Mass General Brigham · Boston, MA · January 2025 – present</span>
+</p>
+<p>
+Clinical translation of a novel dual-energy imager for patient setup verification in radiotherapy. I developed <a href="https://github.com/fdekerme/PrismMaterialDecomposition.jl">PRISM.jl</a>, an open-source Julia framework that implements and benchmarks several GPU-based regularized iterative material decomposition methods for planar dual-energy kV projections.
+</p>
+<h3 id="phd-candidate">
+PhD Candidate
+</h3>
+<p>
+<span class="meta">Université Paris-Saclay, Gustave Roussy Cancer Institute · Villejuif, France · 2021 – 2024</span>
+</p>
+<p>
+Development of <em>LymphoDose</em>, a stochastic numerical framework based on a kinetic Monte Carlo algorithm that estimates the dose received by lymphocytes during radiotherapy. It accounts for peripheral blood circulation, lymphocyte recirculation, and the out-of-field dose to lymph node areas computed by deep learning. The <a href="https://theses.fr/2024UPASL083?domaine=theses.fr">manuscript</a> is available online.
+</p>
+<h3 id="internships">
+Internships
+</h3>
+<ul>
+<li>
+<strong>Gustave Roussy</strong>, Villejuif, February – July 2021: deep-learning generation of synthetic CT scans from MRI images
+</li>
+<li>
+<strong>DFCI/BWH</strong>, Boston, June – August 2020: Monte Carlo modeling of a kilovoltage X-ray source
+</li>
+<li>
+<strong>ICP</strong>, Orsay, July – August 2019: characterization of a picosecond pulsed laser cavity
+</li>
+</ul>
+</details>
+<details>
+<summary>
+Education
+</summary>
+<h3 id="harvard-university-boston-ma">
+Harvard University · Boston, MA
+</h3>
+<h4 id="writing-research-proposals-for-grants-and-fellowships-nanocourse">
+Writing Research Proposals for Grants and Fellowships Nanocourse
+</h4>
+<p>
+<span class="meta">June – July 2026</span>
+</p>
+<h3 id="université-paris-saclay-orsay-france">
+Université Paris-Saclay · Orsay, France
+</h3>
+<h4 id="phd-in-medical-physics">
+PhD in Medical Physics
+</h4>
+<p>
+<span class="meta">2021 – 2024</span>
+</p>
+<p>
+<em>Assessment of the doses received by the peripheral blood and circulating lymphocytes during radiotherapy treatments.</em>
+</p>
+<p>
+Jury: Pr. Guillem Pratx (Stanford University), Pr. Claire Vanpouille-Box (Cornell University), Pr. Corinne Faivre-Finn (University of Manchester), Pr. Dominique Barbolosi (Aix-Marseille University).
+</p>
+<h4 id="immuno-oncology-diploma">
+Immuno-Oncology Diploma
+</h4>
+<p>
+<span class="meta">January – June 2022; first class honours</span>
+</p>
+<p>
+Theoretical and practical training in biological and clinical immuno-oncology (3 hours per week for 6 months).
+</p>
+<h4 id="masters-degree-in-medical-physics">
+Master’s Degree in Medical Physics
+</h4>
+<p>
+<span class="meta">2020 – 2021; first class honours</span>
+</p>
+<p>
+Training focused on the physical basis of medical imaging, radiotherapy and Monte Carlo simulations. Admitted to the national competitive examination <em>Diplôme de Qualification en Physique Radiologique et Médicale</em> (DQPRM), ranked 5/98.
+</p>
+<h4 id="magistère-of-fundamental-physics">
+<a href="https://www.universite-paris-saclay.fr/formation/magisteres/magistere-de-physique-fondamentale-dorsay">Magistère of Fundamental Physics</a>
+</h4>
+<p>
+<span class="meta">2018 – 2021</span>
+</p>
+<p>
+In-depth training in theoretical and experimental physics, with emphasis on particle physics, quantum mechanics, electromagnetism and nuclear physics.
+</p>
+<h3 id="lycée-chateaubriand-rennes-france">
+Lycée Chateaubriand · Rennes, France
+</h3>
+<h4 id="cpge-pcsi-pc">
+<a href="https://en.wikipedia.org/wiki/Classe_pr%C3%A9paratoire_aux_grandes_%C3%A9coles">CPGE</a> PCSI-PC
+</h4>
+<p>
+<span class="meta">2016 – 2018</span>
+</p>
+<p>
+Two years of intensive preparatory classes in mathematics, physics and chemistry.
+</p>
+</details>
+<details>
+<summary>
+Publications and patents
+</summary>
+<h3 id="first-author-publications">
+First-author publications
+</h3>
+<ul>
+<li>
+de Kermenguy F. et al. <em>The AI Vulnerability Storm: Rethinking Cybersecurity in Healthcare.</em> accepted in IJROBP, 2026.
+</li>
+<li>
+de Kermenguy F. et al. <em>Influence of Fractionation and Beam Sequencing on Absorbed Dose to Circulating Lymphocytes During Ultra-High Dose Rate and Conventional Radiotherapy: An In Silico Study.</em> JCO CCI, 2026. <a href="https://doi.org/10.1200/CCI-26-00091">doi:10.1200/CCI-26-00091</a>
+</li>
+<li>
+de Kermenguy F. et al. <em>Medical physics should focus less on geometric precision and more on biological outcomes.</em> JACMP, 2026. <a href="https://doi.org/10.1002/acm2.70636">doi:10.1002/acm2.70636</a>
+</li>
+<li>
+de Kermenguy F. et al. <em>PRISM.jl: An Open-Source Framework for Projection-based Regularized Iterative Spectral Material Decomposition.</em> Med. Phys., 2026. <a href="https://doi.org/10.1002/mp.70499">doi:10.1002/mp.70499</a>
+</li>
+<li>
+de Kermenguy F. et al. <em>Radiation-induced lymphopenia: from mathematical modeling towards mechanistic learning.</em> IJROBP, 2025. <a href="https://doi.org/10.1016/j.ijrobp.2025.07.1429">doi:10.1016/j.ijrobp.2025.07.1429</a>
+</li>
+<li>
+de Kermenguy F. et al. <em>LymphoDose: A lymphocyte dose estimation framework - application to brain radiotherapy.</em> Phys. Med. Biol., 2024. <a href="https://doi.org/10.1088/1361-6560/ad3c8d">doi:10.1088/1361-6560/ad3c8d</a>
+</li>
+<li>
+de Kermenguy F. et al. <em>Radio-induced lymphopenia in the era of anti-cancer immunotherapy.</em> International Review of Cell and Molecular Biology, 2023. <a href="https://doi.org/10.1016/bs.ircmb.2023.03.002">doi:10.1016/bs.ircmb.2023.03.002</a>
+</li>
+</ul>
+<h3 id="co-authored-publications">
+Co-authored publications
+</h3>
+<ul>
+<li>
+Pradelli F. et al. <em>Mapping 75 years of mathematical oncology through the scientific literature.</em> Under review in Nature Communications, 2025.
+</li>
+<li>
+Schott C. et al. <em>Performance evaluation of EBT3, EBT-XD, and OrthoChromic OC-1 Films for Absolute Dose measurement in Ultra-High Dose Rate Electron Beams radiotherapy.</em> Phys. Med., 2026. <a href="https://doi.org/10.1016/j.ejmp.2026.105723">doi:10.1016/j.ejmp.2026.105723</a>
+</li>
+<li>
+Bockel S. et al. <em>Integration of white matter tracts in stereotactic brain radiotherapy treatment planning with a fully automated atlas-based pipeline.</em> Comp. Bio. Med., 2025. <a href="https://doi.org/10.1016/j.compbiomed.2025.111417">doi:10.1016/j.compbiomed.2025.111417</a>
+</li>
+<li>
+Benzazon N. et al. <em>Deep-learning for instantaneous estimation of the out-of-field dose in external beam photon radiotherapy – A proof of concept.</em> IJROBP, 2024. <a href="https://doi.org/10.1016/j.ijrobp.2024.03.007">doi:10.1016/j.ijrobp.2024.03.007</a>
+</li>
+<li>
+Benzazon N. et al. <em>Analytical models for external photon beam radiotherapy out-of-field dose calculation: a scoping review.</em> Front. Oncol., 2023. <a href="https://doi.org/10.3389/fonc.2023.1197079">doi:10.3389/fonc.2023.1197079</a>
+</li>
+</ul>
+<h3 id="patents">
+Patents
+</h3>
+<ul>
+<li>
+<strong>Dosimetric tool for assessing lymphocyte pool irradiation</strong>, co-inventor, European Patent Office, 2025. <a href="https://patents.google.com/patent/WO2025120201A1">WO2025120201A1</a>
+</li>
+</ul>
+</details>
+<details>
+<summary>
+Conferences
+</summary>
+<h3 id="section">
+2026
+</h3>
+<ul>
+<li>
+<em>Physicist point of view: How to mitigate the immunosuppressive effect of RT with advanced RT techniques?</em> Invited speaker, ESTRO Lung Webinar 2026, online. <a href="https://www.estro.org/About/Newsroom/Newsletter/Congresses/Upcoming-Lung-Webinar-NSCLC-(1)">Link</a>
+</li>
+<li>
+<em>Low-dose Radiation, Microbiome, and Anti-tumor Immunity.</em> Invited speaker, ASTRO 2026, Boston, MA. <a href="https://amportal.astro.org/sessions/edu-41-22777/low-dose-radiation-microbiome-and-anti-tumor-immunity-114280">Link</a>
+</li>
+<li>
+<em>Triggered Spectral kV Imaging for Real-Time Intrafraction Bone Tracking Using a Novel Dual-Layer kV Imager.</em> Poster discussion, ASTRO 2026, Boston, MA. <a href="https://amportal.astro.org/sessions/pqa-05-22824/triggered-spectral-kv-imaging-for-real-time-intrafraction-bone-tracking-using-a-novel-dual-la-112731">Link</a>
+</li>
+<li>
+<em>Modelling the immune effects of RT.</em> Invited speaker, ESTRO 2026, Stockholm, Sweden.
+</li>
+</ul>
+<h3 id="section-1">
+2025
+</h3>
+<ul>
+<li>
+<em>Real-Time Material Decomposition Leveraging On-Board Dual Layer kV Imager.</em> Poster discussion, MGB Radiation Oncology Retreat 2025, Boston, MA.
+</li>
+<li>
+<em>Multiscale mechanics in radiotherapy: the case of radiation-induced lymphopenia.</em> Invited speaker, iNanoTheRad 2025, Orsay, France.
+</li>
+<li>
+<em>Radiation-Induced Lymphopenia: From Mathematical Modeling Towards Mechanistic Learning.</em> Proffered paper, MathOnco25 Conference, St. Pete Beach, FL.
+</li>
+<li>
+<em>Application of the Lymphodose Framework to Brain Tumors: Unveiling the Prognostic Power of Circulating Lymphocyte Doses.</em> Poster discussion, AAPM 2025, Washington DC. <a href="https://aapm.confex.com/aapm/2025am/meetingapp.cgi/Paper/19246">Link</a>
+</li>
+</ul>
+<h3 id="section-2">
+2024
+</h3>
+<ul>
+<li>
+<em>A stochastic model to estimate dose to circulating lymphocytes during brain radiotherapy.</em> Proffered paper, ICCR 2024, Lyon, France. <a href="https://hal.science/hal-04720234">Link</a>
+</li>
+<li>
+<em>Lymphopenia after brain radiotherapy: what is the contribution of lymphocytes irradiation? An in-silico study.</em> Mini-oral, ESTRO 2024, Glasgow, UK. <a href="https://dx.doi.org/10.1016/S0167-8140(24)02933-5">Link</a>
+</li>
+</ul>
+<h3 id="section-3">
+2023
+</h3>
+<ul>
+<li>
+<em>Impact of Ultra-High dose rate irradiation on circulating lymphocytes in brain tumours - development of a dosimetric tool.</em> Proffered paper, FRPT 2023, Toronto, Canada.
+</li>
+<li>
+<em>Impact of Ultra-High dose rate irradiation on circulating lymphocytes in brain tumours - development of a dosimetric tool.</em> Proffered paper, INSIRT 2023, Orsay, France.
+</li>
+<li>
+<em>Ultra-High dose rate irradiation spares a large quantity of circulating lymphocytes in brain tumours.</em> Proffered paper, ESTRO 2023, Vienna, Austria. <a href="https://dx.doi.org/10.1016/S0167-8140(23)08679-6">Link</a>
+</li>
+</ul>
+</details>
+<details>
+<summary>
+Open-source packages
+</summary>
+<ul>
+<li>
+<a href="https://github.com/fdekerme/PrismMaterialDecomposition.jl">PRISM.jl</a>: a framework for projection-based regularized iterative material decomposition.
+</li>
+<li>
+<a href="https://github.com/JuliaHealth/DICOMTree.jl">DICOMTree.jl</a>: a Julia package to easily explore DICOM metadata.
+</li>
+<li>
+<a href="https://github.com/fdekerme/PhD_template_UPSalcay">Paris-Saclay thesis template</a>: a Typst template for Université Paris-Saclay PhD theses.
+</li>
+<li>
+<a href="https://github.com/fdekerme/xim-viewer">XIM Viewer</a>: a macOS Quick Look extension for Varian .xim images.
+</li>
+</ul>
+</details>
+<details>
+<summary>
+Grants and awards
+</summary>
+<h3 id="grants">
+Grants
+</h3>
+<ul>
+<li>
+<strong><a href="https://imoworkshop.org/about.html">IMO workshop</a> $50,000 pilot grant</strong>, November 2025. <em>AI-assisted rapid mathematical model development for restoration ecology-guided CAR-T cells therapy.</em> Funded by the <a href="https://www.moffitt.org/research-science/centers-and-institutes/centers-of-excellence/center-of-excellence-for-evolutionary-therapy/">Center of Excellence for Evolutionary Therapy</a> (Moffitt Cancer Center). Member of the winning workshop team and co-author of the funded proposal.
+</li>
+<li>
+<strong>GS LSH €16,000 pilot grant</strong>, June 2024. <em>ImmunoPET for lymphocyte recirculation dynamics after irradiation in a mice glioblastoma model.</em> Funded by the <a href="https://www.universite-paris-saclay.fr/en/graduate-schools/graduate-school-life-sciences-and-health/open-calls-gs-lsh">Paris-Saclay Graduate School Life Sciences and Health</a>. Co-author of the funded proposal.
+</li>
+</ul>
+<h3 id="awards-and-honors">
+Awards and honors
+</h3>
+<ul>
+<li>
+<strong>Winner (1st place)</strong>, Early Career Symposium of the 2026 AAPM New England Chapter, Boston, MA.
+</li>
+<li>
+<strong>Travel Award</strong>, Mathematical Oncology Conference 2025 and 13th IMO Workshop, Moffitt Cancer Center, Tampa, FL.
+</li>
+<li>
+<strong>Blue-Ribbon Best Poster Award</strong>, Mass General Brigham Radiation Oncology Retreat 2025, Boston, MA.
+</li>
+</ul>
+</details>
+<details>
+<summary>
+Service, teaching and skills
+</summary>
+<h3 id="community-and-organization">
+Community and organization
+</h3>
+<ul>
+<li>
+<a href="https://www.aapm.org/org/structure/default.asp?committee_code=WGCS">AAPM Working Group on Cybersecurity (WGCS)</a>: member since 2026.
+</li>
+<li>
+<a href="https://www.phiro.science/pb-assets/Health%20Advance/journals/phro/PHRO_call_for_applications_flyer-1763399816927.pdf">phiRO REMI program</a>: Reviewing and Editorial Mentorship Initiative, a year-long program that trains the next generation of journal editors.
+</li>
+<li>
+<a href="https://www.immunorad.org/">ImmunoRad</a> (International Conference on Immunotherapy Radiotherapy Combinations): Communications Manager. Organizer and chair of the 2025 session “Radiation Dose, Modalities, and Resistance”. Created the <a href="https://www.linkedin.com/company/immunorad/">LinkedIn community</a> and wrote a weekly scientific newsletter that reached 2,000+ subscribers over three years.
+</li>
+<li>
+<a href="https://mathematical-oncology.org/">Mathematical Oncology Blog</a>: active member and manager of its <a href="https://www.linkedin.com/company/mathematical-oncology/">LinkedIn page</a>.
+</li>
+</ul>
+<h3 id="mentoring-and-teaching">
+Mentoring and teaching
+</h3>
+<ul>
+<li>
+Lecturer for the course “Physics of Radiotherapy” in radiation therapist training.
+</li>
+<li>
+Lecturer in the Gustave Roussy Radiobiology program (2025, 2026 and 2027).
+</li>
+<li>
+Teaching assistant for “Physics 1” in the Harvard Medical Physics Certificate Program.
+</li>
+<li>
+Supervised a 4-month master’s student internship on a side project related to my PhD.
+</li>
+</ul>
+</details>
+</main>
+<hr>
+<footer>
+<p>Copyright &copy; 2023–2026 François de Kermenguy. Verbatim copying and redistribution of this entire page are permitted provided this notice is preserved. Third-party images and quotations belong to their authors.<br>
+This site is plain HTML made with <a href="https://pandoc.org">pandoc</a> and a short Python script (<a href="https://github.com/fdekerme">GitHub</a>). It uses no JavaScript and no cookies. Visits are counted anonymously with <a href="https://www.goatcounter.com">GoatCounter</a>, which collects no personal data.</p>
+</footer>
+<img src="https://fdekerme.goatcounter.com/count?p=/cv.html" alt="" width="1" height="1" style="position:absolute">
+</body>
+</html>

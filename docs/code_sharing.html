@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Let the browser use its own dark colours when the system is in dark mode. -->
+<meta name="color-scheme" content="light dark">
+<title>Code sharing should be mandatory for publishing - François de Kermenguy's Personal Site</title>
+<link rel="icon" href="Blason_famille_fr_de_Kermenguy.svg" type="image/svg+xml">
+<style>
+  /* Narrow centred column; everything else is the browser default. */
+  body { max-width: 45em; margin: 0 auto; padding: 0 1em; line-height: 1.5; }
+  img { max-width: 100%; height: auto; }
+  /* Space between long list items so each one reads as a separate entry. */
+  li + li { margin-top: .4em; }
+  /* CV drop-downs: the clickable title looks like a section heading. */
+  summary { font-size: 1.4em; font-weight: bold; cursor: pointer; margin: .6em 0; }
+  details[open] { margin-bottom: 1.5em; }
+  /* Indent the text under each CV heading, like the lists in other sections. */
+  details > p { margin-left: 2.5em; }
+  /* Education: degrees (h4) are indented under their institution (h3). */
+  details > h4 { margin-left: 1.25em; margin-bottom: .6em;
+                 display: list-item; list-style: disc inside; }
+  /* Small grey line under a heading: place and dates (CV pages). */
+  .meta { display: block; color: GrayText; margin-top: -.6em; }
+  /* Code: light box in both modes so the highlighting colours stay readable. */
+  pre { background: #f4f4f4; color: #000; padding: .5em; overflow-x: auto; }
+  @media (prefers-color-scheme: dark) {
+    a { color: #8cf; }
+    a:visited { color: #c9f; }
+  }
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="cv.html">CV</a>
+</nav>
+<hr>
+<main>
+<h1>Code sharing should be mandatory for publishing</h1>
+<p><em>2026-10-11</em></p>
+<p>Interesting <a href="https://doi.org/10.1016/j.radonc.2026.111755">editorial in the Green Journal</a> about source code availability in radiation oncology research.</p>
+<p>Among the leading barriers to resource sharing, the paper cites “the effort required to clean up and document code before release”. I think it is a poor reason not to share code. If you’re not confident enough in your program to share it, why should I trust the results in your paper? This question is more insidious now that writing code is almost free and automated with AI tools. LLMs can generate clean-looking (but incorrect!) code that is tempting to blindly trust.</p>
+<p>Moreover, the fact that (patient) data are not (easily) shareable should not be an obstacle. Techniques inspired by zero-knowledge proofs of computation could be used to verify that a given output (data, figures…) was genuinely produced by a specific version of the code, while the data itself stays completely hidden. This doesn’t guarantee the code is correct, but it closes the door on undisclosed changes between what was run and what was published, which is a meaningful step for trust and reproducibility.</p>
+<p>Furthermore, the traditional research paper model is increasingly being questioned (e.g. the recent <a href="https://doi.org/10.1038/s41586-026-11044-y">Paper2Agent Nature paper</a>, which reimagines research papers as interactive and reliable AI agents). Shipping code alongside the paper fits into that same broader shift toward more executable and queryable science.</p>
+<p>It is the role of the editors to provide a sandbox/virtual machine for the reviewer with ready-to-run code (like a Docker image or a Binder link). I really think that the printed publication model, with static articles, is outdated. For the reader, you could imagine having interactive figures, which would be a big step toward “executable papers”.</p>
+</main>
+<hr>
+<footer>
+<p>Copyright &copy; 2023–2026 François de Kermenguy. Verbatim copying and redistribution of this entire page are permitted provided this notice is preserved. Third-party images and quotations belong to their authors.<br>
+This site is plain HTML made with <a href="https://pandoc.org">pandoc</a> and a short Python script (<a href="https://github.com/fdekerme">GitHub</a>). It uses no JavaScript and no cookies. Visits are counted anonymously with <a href="https://www.goatcounter.com">GoatCounter</a>, which collects no personal data.</p>
+</footer>
+<img src="https://fdekerme.goatcounter.com/count?p=/code_sharing.html" alt="" width="1" height="1" style="position:absolute">
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Let the browser use its own dark colours when the system is in dark mode. -->
+<meta name="color-scheme" content="light dark">
+<title>Are you obsolete? - François de Kermenguy's Personal Site</title>
+<link rel="icon" href="Blason_famille_fr_de_Kermenguy.svg" type="image/svg+xml">
+<style>
+  /* Narrow centred column; everything else is the browser default. */
+  body { max-width: 45em; margin: 0 auto; padding: 0 1em; line-height: 1.5; }
+  img { max-width: 100%; height: auto; }
+  /* Space between long list items so each one reads as a separate entry. */
+  li + li { margin-top: .4em; }
+  /* CV drop-downs: the clickable title looks like a section heading. */
+  summary { font-size: 1.4em; font-weight: bold; cursor: pointer; margin: .6em 0; }
+  details[open] { margin-bottom: 1.5em; }
+  /* Indent the text under each CV heading, like the lists in other sections. */
+  details > p { margin-left: 2.5em; }
+  /* Education: degrees (h4) are indented under their institution (h3). */
+  details > h4 { margin-left: 1.25em; margin-bottom: .6em;
+                 display: list-item; list-style: disc inside; }
+  /* Small grey line under a heading: place and dates (CV pages). */
+  .meta { display: block; color: GrayText; margin-top: -.6em; }
+  /* Code: light box in both modes so the highlighting colours stay readable. */
+  pre { background: #f4f4f4; color: #000; padding: .5em; overflow-x: auto; }
+  @media (prefers-color-scheme: dark) {
+    a { color: #8cf; }
+    a:visited { color: #c9f; }
+  }
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="cv.html">CV</a>
+</nav>
+<hr>
+<main>
+<h1>Are you obsolete?</h1>
+<p><em>2026-02-27</em></p>
+<p>Last November, while working on a chimeric antigen receptor T-cell (CAR-T) model for the 13th IMO workshop, we conducted an experiment: we dragged and dropped a published CAR-T cell study into Google Gemini and asked it to replicate the results by generating Python code. In less than a minute, it wrote the code to solve the equations and generated an almost pixel-perfect reproduction of the paper’s plots. We then asked it to personalize the model with specific mechanisms, and it performed flawlessly. That was in November 2025. In the meantime, far more powerful models—such as Anthropic’s Claude 4.6 Opus and OpenAI’s ChatGPT 5.3—have been released, proving even more capable in reasoning and coding tasks <a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>. If you believe that Large Language Models (LLMs) “keep hallucinating” or are “not that good,” it is likely because you are using a free version or an older model (where “older” now means only six months old) <a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>, <a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. Actually, if your current work consists primarily of writing code, you may never write a single line of code again. Instead, you will pivot to “LLM supervision” (or “vibe coding”): prompting, checking generated code and results, and prompting again. At first, it feels like magic; after a few weeks, you start to worry.</p>
+<p>AI is threatening scientific jobs, and data analysis and modeling positions are already becoming obsolete <a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>, <a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>. Every “purely cognitive” field, such as mathematics <a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>, theoretical physics <a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>, or computer science, will likely be heavily impacted. For instance, AlphaEvolve was recently presented as a tool for “autonomously discovering novel mathematical constructions and advancing our understanding of long-standing open problems.” <a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>, in addition to the resolution of some Erdős Problems <a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a>. In a recent interview with The Atlantic <a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a>, mathematician Terence Tao stated, “We are basically seeing AIs used on par with the contribution that I would expect a junior human co-author to make.” If you are an established Principal Investigator (PI), you may see this revolution as a great opportunity to do much more in less time with fewer resources. If you are a PhD student or a postdoc (i.e., the “resources”), you should probably be worried. Why would a PI spend thousands of dollars per month on you when a $20 Claude subscription does the job better, 24/7? Even when we eventually pay the “real price” for these models—as major AI companies currently lose billions of dollars every year—you will probably still not be competitive. Consequently, as if the grant crisis in the US were not enough, postdocs must now contend with this formidable new challenger, which could drastically reduce job offers in the coming months and years.</p>
+<p>The situation will also be disruptive for scientific publishers <a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a>, paper mills leveraging LLMs for industrial fake article production. The preprint site arXiv recently banned computer science reviews after being flooded with low-quality, AI-generated content <a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a>. In fields that are primarily computer-based, like mathematical oncology, the situation will likely mirror this within the next few months, and no clear strategies to overcome this have yet been proposed. AI is not a “wait and see” technology; it is here. In a recent Nature article , authors found that scientists that use AI in their research publish 3.02 times more papers, receive 4.84 times more citations, and become research project leaders 1.37 years earlier than those who do not <a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a>. Given current selection criteria for young scientists, avoiding AI is simply not viable. A significant portion of the skills you learned (probably during your PhD) is now obsolete. Coding? Prompt. Literature review? Prompt. Writing or reviewing a paper? Prompt. While generating truly new ideas can be “assisted” by an LLM, it remains (for now) a human-specific skill. However, these ideas and the ability to estimate their relevance come from experience acquired through manual work, not through prompting. It is therefore urgent that we rethink undergraduate and PhD training, as well as academic selection processes in mathematical oncology and related fields. We must ensure that the next generation of scientists possesses relevant skills for the AI era while avoiding the “mental atrophy” described in Isaac Asimov’s The Feeling of Power <a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a>.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>E. Hughes and R. Alexander, “Benchmarking AI Performance on End-to-End Data Science Projects,” Feb. 15, 2026, arXiv: arXiv:2602.14284. doi: 10.48550/arXiv.2602.14284.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>M. Shumer, “Something Big Is Happening,” matt shumer. Accessed: Feb. 26, 2026. [Online]. Available: https://shumer.dev/something-big-is-happening<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>E. K. Chen, M. Belkin, L. Bergen, and D. Danks, “Does AI already have human-level intelligence? The evidence is clear,” Nature, vol. 650, no. 8100, pp. 36–40, Feb. 2026, doi: 10.1038/d41586-026-00285-6.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>L. Zhu, “‘Am I redundant?’: how AI changed my career in bioinformatics,” Nature, Oct. 2025, doi: 10.1038/d41586-025-03135-z.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>E. Chen, “AI is threatening science jobs. Which ones are most at risk?,” Nature, Feb. 2026, doi: 10.1038/d41586-026-00444-9.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>B. Naskręcki and K. Ono, “Mathematical discovery in the age of artificial intelligence,” Nat. Phys., vol. 21, no. 10, pp. 1504–1506, Oct. 2025, doi: 10.1038/s41567-025-03042-0.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>S. Lu, Z. Jin, T. J. Zhang, P. Kos, J. I. Cirac, and B. Schölkopf, “Can Theoretical Physics Research Benefit from Language Agents?,” Jun. 06, 2025, arXiv: arXiv:2506.06214. doi: 10.48550/arXiv.2506.06214.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>B. Georgiev, J. Gómez-Serrano, T. Tao, and A. Z. Wagner, “Mathematical exploration and discovery at scale,” Dec. 22, 2025, arXiv: arXiv:2511.02864. doi: 10.48550/arXiv.2511.02864.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>N. Sothanaphan, “Resolution of Erdős Problem #728: a writeup of Aristotle’s Lean proof,” Jan. 26, 2026, arXiv: arXiv:2601.07421. doi: 10.48550/arXiv.2601.07421.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>M. Wong, “The Edge of Mathematics,” The Atlantic. Accessed: Feb. 26, 2026. [Online]. Available: https://www.theatlantic.com/technology/2026/02/ai-math-terrance-tao/686107/<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>K. Kusumegi, X. Yang, P. Ginsparg, M. de Vaan, T. Stuart, and Y. Yin, “Scientific production in the era of large language models,” Science, vol. 390, no. 6779, pp. 1240–1243, Dec. 2025, doi: 10.1126/science.adw3000.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p>D. Castelvecchi, “Preprint site arXiv is banning computer-science reviews: here’s why,” Nature, Nov. 2025, doi: 10.1038/d41586-025-03664-7.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p>Q. Hao, F. Xu, Y. Li, and J. Evans, “Artificial intelligence tools expand scientists’ impact but contract science’s focus,” Nature, vol. 649, no. 8099, pp. 1237–1243, Jan. 2026, doi: 10.1038/s41586-025-09922-y.<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>“The Feeling of Power,” Wikipedia. Jan. 01, 2026. Accessed: Feb. 27, 2026. [Online]. Available: https://en.wikipedia.org/w/index.php?title=The_Feeling_of_Power&amp;oldid=1330650243<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+</main>
+<hr>
+<footer>
+<p>Copyright &copy; 2023–2026 François de Kermenguy. Verbatim copying and redistribution of this entire page are permitted provided this notice is preserved. Third-party images and quotations belong to their authors.<br>
+This site is plain HTML made with <a href="https://pandoc.org">pandoc</a> and a short Python script (<a href="https://github.com/fdekerme">GitHub</a>). It uses no JavaScript and no cookies. Visits are counted anonymously with <a href="https://www.goatcounter.com">GoatCounter</a>, which collects no personal data.</p>
+</footer>
+<img src="https://fdekerme.goatcounter.com/count?p=/are_you_obsolete.html" alt="" width="1" height="1" style="position:absolute">
+</body>
+</html>
