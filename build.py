@@ -43,7 +43,7 @@ TEXT_NOTICE = (f"Copyright &copy; 2023–{YEAR} {AUTHOR}. Verbatim copying and "
                "to their authors.")
 LICENSE_NOTICE = ('This site is plain HTML made with <a href="https://pandoc.org">'
                   'pandoc</a> and a short Python script (<a href="https://github.com/'
-                  'fdekerme">GitHub</a>). It uses no JavaScript and no cookies. '
+                  'fdekerme/blog">GitHub</a>). It uses no JavaScript and no cookies. '
                   'Visits are counted anonymously with <a href="https://www.'
                   'goatcounter.com">GoatCounter</a>, which collects no personal data.')
 # Visitor counter: your GoatCounter code (the NAME in NAME.goatcounter.com).
