@@ -3,7 +3,7 @@ title: Why should you donate to Wikipedia? (and stop using Claude)
 date: 2026-12-19
 ---
 
-The rise of LLMs is drastically reshaping the way we browse the web and search for information. If we are not asking an LLM directly, many of us now meet one at the top of our search results in Google's "AI Overviews". This is not problematic in itself (even if it is slowly [killing the open web](src/posts/2026/open_web.md)), but this new information landscape risks locking knowledge behind proprietary walls.
+The rise of LLMs is drastically reshaping the way we browse the web and search for information. If we are not asking an LLM directly, many of us now meet one at the top of our search results in Google's "AI Overviews". This is not problematic in itself (even if it is slowly [killing the open web](opem_web.html)), but this new information landscape risks locking knowledge behind proprietary walls.
 
 Anthropic, in particular, has been accused of lobbying for restrictions on open-weight models to protect its business, and of backing measures such as the [TRACE Act](https://news.ycombinator.com/item?id=50852005). This proposal would require platforms like Hugging Face and GitHub to verify the identity of anyone uploading or downloading certain AI models and tools, mainly those tied to foreign adversaries. [^1]
 
