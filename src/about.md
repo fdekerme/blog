@@ -20,7 +20,7 @@ My full academic background is on the [CV](cv.html) page.
 
 ## Contact me
 
-- Email: fdekermenguy@bwh.harvard.edu
+- Email: [fdekermenguy@bwh.harvard.edu](mailto:fdekermenguy@bwh.harvard.edu)
 - Signal: fdekerm.26
 
 ## Find me online
