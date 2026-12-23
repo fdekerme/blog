@@ -1,7 +1,7 @@
 > *Indeed what I have here written makes no claim to novelty in points of detail; and therefore I give no sources, because it is indifferent to me whether what I have thought has already been thought before me by another.*\
 > — [Wittgenstein, *Tractatus Logico-Philosophicus*](https://wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_(English))
 
-My name is François de Kermenguy. I am a medical physics resident in Boston, MA. My research interests include (1) the effects of radiation on the immune system, (2) dual-energy imaging for image-guided radiotherapy and its applications, and (3) cybersecurity in healthcare.
+My name is François de Kermenguy. I live in Boston, MA, and I am a medical physics resident and research fellow at Harvard Medical School / Mass General Brigham. My research interests include (1) the effects of radiation on the immune system, (2) dual-energy imaging for image-guided radiotherapy and its applications, and (3) cybersecurity in healthcare.
 I am also a free and open-source software enthusiast, with broader interests in ethnology, science policy, and geopolitics.
 
 <!-- One "# YEAR" heading per year, then one line per item: "- MM-DD: text".
